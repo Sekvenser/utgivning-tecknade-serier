@@ -2,6 +2,7 @@ id: '9789175155135'
 isbn: '9789175155135'
 title: Spider-Man - Komplett kalabalik!
 authors:
+- Maihack, Mike
 - Maihak, Mike
 publisher: Kartago
 year: 2026
@@ -21,6 +22,7 @@ cover_url: covers/9789175155135.jpg
 source_url: https://www.grandocean.se/shop/21-paa-gaang/12148-spider-man---komplett-kalabalik/
 sources:
 - grandocean
+- libris
 grandocean_id: 12148
 hidden: false
 added_at: '2026-08-24T14:45:17+00:00'

@@ -3,6 +3,9 @@ isbn: '9789198991703'
 title: Marvels universum julspecial 2026
 authors:
 - Göranson, Fabian
+- Sabbatini, Federico
+- Vincentini, Federico
+- Ziglar, Cody
 publisher: Sanatorium
 year: 2026
 published: '2026'
@@ -14,6 +17,7 @@ cover_url: covers/9789198991703.jpg
 source_url: https://www.grandocean.se/shop/21-paa-gaang/12254-marvels-universum-julspecial-2026/
 sources:
 - grandocean
+- libris
 grandocean_id: 12254
 hidden: false
 added_at: '2026-08-28T11:11:42+00:00'

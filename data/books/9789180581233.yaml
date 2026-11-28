@@ -3,6 +3,7 @@ isbn: '9789180581233'
 title: Det hemliga vapnet jubileumsutgåva
 authors:
 - Hergé
+- Hergé, 1907-1983
 publisher: Cobolt
 year: 2025
 published: '2025'
@@ -26,6 +27,7 @@ cover_url: covers/9789180581233.jpg
 source_url: https://www.grandocean.se/shop/21-paa-gaang/11984-det-hemliga-vapnet-jubileumsutgaava/
 sources:
 - grandocean
+- libris
 grandocean_id: 11984
 hidden: false
 added_at: '2026-08-24T14:45:17+00:00'

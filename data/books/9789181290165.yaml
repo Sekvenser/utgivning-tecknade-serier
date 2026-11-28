@@ -3,6 +3,7 @@ isbn: '9789181290165'
 title: 91:an Mästerverk Jonas Darnell - Det hemliga vapnet och andra historier
 authors:
 - Darnell, Jonas
+- Darnell, Jonas, 1964-
 publisher: Egmont Publishing
 year: 2026
 published: '2026'
@@ -20,6 +21,7 @@ cover_url: covers/9789181290165.jpg
 source_url: https://www.grandocean.se/shop/10-allaalders/12119-91an-masterverk-jonas-darnell---det-hemliga-vapnet-och-andra-historier/
 sources:
 - grandocean
+- libris
 grandocean_id: 12119
 hidden: false
 added_at: '2026-08-25T15:00:24+00:00'
