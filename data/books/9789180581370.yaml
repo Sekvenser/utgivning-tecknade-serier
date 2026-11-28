@@ -3,6 +3,8 @@ isbn: '9789180581370'
 title: Gaston - Snilleblixtar och dundertabbar
 authors:
 - Delaf
+- Trondheim, Lewis
+- Wahlberg, Björn
 publisher: Cobolt
 year: 2027
 published: '2027'
@@ -23,6 +25,7 @@ cover_url: covers/9789180581370.jpg
 source_url: https://www.grandocean.se/shop/21-paa-gaang/12284-gaston---snilleblixtar-och-dundertabbar/
 sources:
 - grandocean
+- libris
 grandocean_id: 12284
 hidden: false
 added_at: '2026-10-20T12:13:07+00:00'

@@ -2,6 +2,9 @@ id: '9789198991697'
 isbn: '9789198991697'
 title: Spider-Man - Tortyr
 authors:
+- Boström, Johan
+- Eriksson, Andreas
+- Jameson, Ola
 - Mackie, Howard
 - McFarlane, Todd
 - Texeira, Mark
@@ -20,6 +23,7 @@ cover_url: covers/9789198991697.jpg
 source_url: https://www.grandocean.se/shop/21-paa-gaang/12253-spider-man---tortyr/
 sources:
 - grandocean
+- libris
 grandocean_id: 12253
 hidden: false
 added_at: '2026-08-28T11:11:42+00:00'

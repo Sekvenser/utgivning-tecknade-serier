@@ -2,6 +2,7 @@ id: '9789180581349'
 isbn: '9789180581349'
 title: Blueberrys ungdom 1
 authors:
+- Carlsson, Stefan
 - Charlier, Jean-Michel
 - Giraud, Jean
 publisher: Cobolt
@@ -26,6 +27,7 @@ cover_url: covers/9789180581349.jpg
 source_url: https://www.grandocean.se/shop/21-paa-gaang/12140-blueberrys-ungdom-1/
 sources:
 - grandocean
+- libris
 grandocean_id: 12140
 hidden: false
 added_at: '2026-08-24T14:45:17+00:00'
