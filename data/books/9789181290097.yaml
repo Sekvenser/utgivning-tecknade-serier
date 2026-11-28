@@ -3,6 +3,7 @@ isbn: '9789181290097'
 title: Walt Disneys Ankeborg 4
 authors:
 - Disney
+- Storøy, Simen
 publisher: Egmont
 year: 2026
 published: '2026'
@@ -23,6 +24,7 @@ cover_url: covers/9789181290097.jpg
 source_url: https://www.grandocean.se/shop/21-paa-gaang/12131-walt-disneys-ankeborg-4/
 sources:
 - grandocean
+- libris
 grandocean_id: 12131
 hidden: false
 added_at: '2026-08-24T14:45:17+00:00'

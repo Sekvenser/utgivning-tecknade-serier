@@ -2,7 +2,12 @@ id: '9789180743525'
 isbn: '9789180743525'
 title: Kalle Anka Pocket Special - Riddar Romare
 authors:
+- Bartosch Edström, Carin
 - Disney
+- Emond, Ingrid
+- Ling Meijer, Anna
+- Nilsson, Christer
+- Olausson, Kaija
 publisher: Egmont Kärnan
 year: 2026
 published: '2026'
@@ -15,6 +20,7 @@ cover_url: covers/9789180743525.png
 source_url: https://www.grandocean.se/shop/21-paa-gaang/12224-kalle-anka-pocket-special---riddar-romare/
 sources:
 - grandocean
+- libris
 grandocean_id: 12224
 hidden: false
 added_at: '2026-08-24T14:45:17+00:00'

@@ -2,6 +2,7 @@ id: '9789180581196'
 isbn: '9789180581196'
 title: Iznogoud 1962 - 1969
 authors:
+- Andersson, Per A.J.
 - Goscinny, René
 - Tabary, Jean
 publisher: Cobolt
@@ -27,6 +28,7 @@ cover_url: covers/9789180581196.jpg
 source_url: https://www.grandocean.se/shop/21-paa-gaang/11826-iznogoud-1962---1969/
 sources:
 - grandocean
+- libris
 grandocean_id: 11826
 hidden: false
 added_at: '2026-08-24T14:45:17+00:00'

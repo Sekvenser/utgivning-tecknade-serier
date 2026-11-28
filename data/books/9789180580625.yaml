@@ -2,6 +2,7 @@ id: '9789180580625'
 isbn: '9789180580625'
 title: Jaktfalkarna samlade äventyr 3 - Flygpiraterna
 authors:
+- Carlsson, Stefan
 - Charlier, Jean-Michel
 - Uderzo, Albert
 publisher: Cobolt
@@ -23,6 +24,7 @@ cover_url: covers/9789180580625.jpg
 source_url: https://www.grandocean.se/shop/21-paa-gaang/12001-jaktfalkarna-samlade-aventyr-3---flygpiraterna/
 sources:
 - grandocean
+- libris
 grandocean_id: 12001
 hidden: false
 added_at: '2026-08-24T14:45:17+00:00'

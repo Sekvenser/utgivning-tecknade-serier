@@ -2,7 +2,9 @@ id: '9789180581066'
 isbn: '9789180581066'
 title: Blake och Mortimer 3 - Det gula tecknet
 authors:
+- Jacobs, Edgar P.
 - Jacobs, Edgar, P
+- Wahlberg, Björn
 publisher: Cobolt
 year: 2026
 published: '2026'
@@ -31,6 +33,7 @@ cover_url: covers/9789180581066.jpg
 source_url: https://www.grandocean.se/shop/21-paa-gaang/12139-blake-och-mortimer-3---det-gula-tecknet/
 sources:
 - grandocean
+- libris
 grandocean_id: 12139
 hidden: false
 added_at: '2026-08-24T14:45:17+00:00'

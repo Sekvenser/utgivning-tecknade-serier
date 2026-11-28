@@ -2,7 +2,10 @@ id: '9789181290493'
 isbn: '9789181290493'
 title: Lars Mortimers magiska värld
 authors:
+- Kamieniarczyk, Alan
 - Mortimer, Lars
+- Wanloo, Johan
+- Åström, Björn
 publisher: Egmont
 year: 2026
 published: '2026'
@@ -15,6 +18,7 @@ cover_url: covers/9789181290493.jpg
 source_url: https://www.grandocean.se/shop/10-allaalders/12175-lars-mortimers-magiska-varld/
 sources:
 - grandocean
+- libris
 grandocean_id: 12175
 hidden: false
 added_at: '2026-08-25T15:00:24+00:00'

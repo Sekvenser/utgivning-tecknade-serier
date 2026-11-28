@@ -2,8 +2,10 @@ id: '9789180581295'
 isbn: '9789180581295'
 title: Solo leveling 14 - Spelarens död
 authors:
+- Bergström, My
 - Chugong
 - DUBU
+- Dubu
 publisher: Cobolt
 year: 2027
 published: '2027'
@@ -17,6 +19,7 @@ cover_url: covers/9789180581295.jpg
 source_url: https://www.grandocean.se/shop/21-paa-gaang/12292-solo-leveling-14---spelarens-dod/
 sources:
 - grandocean
+- libris
 grandocean_id: 12292
 hidden: false
 added_at: '2026-10-20T12:13:07+00:00'

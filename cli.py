@@ -4,6 +4,8 @@
 Sources:
   - Libris (libris.kb.se xsearch API) - authoritative catalog of published books.
     Query: SAB class Hci (tecknade serier) in Swedish, published from START_YEAR onward.
+  - Libris XL (libris.kb.se/find.jsonld) - genre/form "Tecknade serier" in Swedish,
+    for comics catalogued without a SAB code.
   - GrandOcean "På gång" shop category - upcoming/small-press titles, often ahead
     of Libris cataloguing. Gives cover image + full description text.
 
@@ -175,6 +177,80 @@ def fetch_libris(year_from, year_to):
     return [r for r in records if r]
 
 
+# Many comics carry only the genre/form "Tecknade serier" and no SAB code, so
+# xsearch's SAB query never sees them. Libris XL's search API can filter on
+# genre/form; xsearch can't.
+LIBRIS_XL_COMICS = "https://id.kb.se/term/saogf/Tecknade%20serier"
+
+
+def fetch_libris_xl(year_from, year_to):
+    params = {
+        "q": "*",
+        "instanceOf.category.@id": LIBRIS_XL_COMICS,
+        "instanceOf.language.@id": "https://id.kb.se/language/swe",
+        "min-publication.year": year_from,
+        "max-publication.year": year_to,
+        "@type": "PhysicalResource",  # skips e-books and MTM audio
+        "_limit": 200,
+        "_offset": 0,
+    }
+    records = []
+    while True:
+        data = json.loads(http_get("https://libris.kb.se/find.jsonld", params))
+        items = data.get("items", [])
+        records += [r for r in map(normalize_libris_xl, items) if r]
+        params["_offset"] += len(items)
+        if not items or params["_offset"] >= data["totalItems"]:
+            break
+    return records
+
+
+def normalize_libris_xl(item):
+    """Map a Libris XL instance to the same shape normalize_libris() gives."""
+    title_node = next((t for t in item.get("hasTitle", []) if t.get("@type") == "Title"),
+                      (item.get("hasTitle") or [{}])[0])
+    title = first(title_node.get("mainTitle"))
+    if title_node.get("subtitle"):
+        title += " : " + first(title_node["subtitle"])
+    for part in [title_node] + title_node.get("hasPart", []):
+        for key in ("partNumber", "partName"):
+            if part.get(key):
+                title += " · " + first(part[key])
+    if not title.strip():
+        return None
+    pub = (item.get("publication") or [{}])[0]
+    year = extract_year(pub.get("year"), pub.get("date"))
+    if year is not None and year < START_YEAR:
+        return None
+    pub_agent = pub.get("agent") or {}
+    authors = []
+    for contribution in item.get("instanceOf", {}).get("contribution", []):
+        agents = contribution.get("agent") or []
+        for a in agents if isinstance(agents, list) else [agents]:
+            name = first(a.get("name")) or ", ".join(
+                first(a.get(k)) for k in ("familyName", "givenName") if a.get(k))
+            if name and name not in authors:
+                authors.append(name)
+    isbn = next((x.get("value", "") for x in item.get("identifiedBy", []) if x.get("@type") == "ISBN"), "")
+    libris_id = item["@id"].split("#")[0].rsplit("/", 1)[-1]
+    return {
+        "isbn": re.sub(r"[^0-9Xx]", "", first(isbn)),
+        "title": title.strip(),
+        "authors": authors,
+        "publisher": first(pub_agent.get("label") if isinstance(pub_agent, dict) else "").strip(),
+        "year": year,
+        "published": first(pub.get("year")) or "",
+        "language": "swe",
+        "description": "",
+        "cover_url": "",
+        # Same form as xsearch's identifier, so record_id() matches across both.
+        # ponytail: an ISBN-less record catalogued before Libris' ~2019 migration has a numeric xsearch id
+        # but an opaque XL id, so it would be added twice; dedupe on title+year if that shows up.
+        "source_url": f"http://libris.kb.se/bib/{libris_id}",
+        "sources": ["libris"],
+    }
+
+
 def parse_libris_id(url_or_id):
     """Accepts a bare id, or a full libris.kb.se URL in any of its forms
     (with or without "/bib/", trailing slash, or a "?_q=..." query string)."""
@@ -239,6 +315,9 @@ def fetch_libris_description(source_url):
     record (same identifier, fetched as JSON-LD) often does -- usually
     republished from Bokinfo's trade data. Used to backfill books that
     GrandOcean doesn't stock."""
+    # A book first found on GrandOcean keeps that source_url even after Libris also matches it.
+    if "libris.kb.se" not in source_url:
+        return ""
     req = urllib.request.Request(source_url, headers={"User-Agent": USER_AGENT, "Accept": "application/ld+json"})
     with urllib.request.urlopen(req, timeout=20) as resp:
         data = json.loads(resp.read())
@@ -853,7 +932,7 @@ def fetch_field_with_progress(items, label, field, fetch_fn, every=50):
     for i, b in enumerate(items, 1):
         try:
             value = fetch_fn(b)
-        except (urllib.error.URLError, json.JSONDecodeError) as exc:
+        except (urllib.error.URLError, ValueError) as exc:  # ValueError: non-JSON or non-UTF-8 body
             print(f"warning: failed to fetch {label} for {b['id']}: {exc}", file=sys.stderr)
             value = ""
         if value:
@@ -876,6 +955,11 @@ def cmd_update(args):
     libris_records = fetch_libris(START_YEAR, year_to)
     print(f"  {len(libris_records)} records", file=sys.stderr)
     merge(store, libris_records)
+
+    print("Fetching Libris XL (genre/form Tecknade serier)...", file=sys.stderr)
+    libris_xl_records = fetch_libris_xl(START_YEAR, year_to)
+    print(f"  {len(libris_xl_records)} records", file=sys.stderr)
+    merge(store, libris_xl_records)
 
     print("Fetching GrandOcean...", file=sys.stderr)
     go_records = fetch_grandocean(covers_dir)

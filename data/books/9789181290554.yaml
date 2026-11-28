@@ -2,7 +2,10 @@ id: '9789181290554'
 isbn: '9789181290554'
 title: Hälge, fotobok 28 - Två älgar i en smäll
 authors:
+- Didring Leksell, Karin
+- Kamieniarczyk, Alan
 - Mortimer, Lars
+- Åström, Björn
 publisher: Egmont
 year: 2026
 published: '2026'
@@ -16,6 +19,7 @@ cover_url: covers/9789181290554.jpg
 source_url: https://www.grandocean.se/shop/21-paa-gaang/12169-halge-fotobok-28---tvaa-algar-i-en-small/
 sources:
 - grandocean
+- libris
 grandocean_id: 12169
 hidden: false
 added_at: '2026-08-24T14:45:17+00:00'

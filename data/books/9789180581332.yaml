@@ -2,6 +2,7 @@ id: '9789180581332'
 isbn: '9789180581332'
 title: Adèle Blanc-Sec 4
 authors:
+- Carlsson, Stefan
 - Tardi, Jacques
 publisher: Cobolt
 year: 2026
@@ -23,6 +24,7 @@ cover_url: covers/9789180581332.jpg
 source_url: https://www.grandocean.se/shop/21-paa-gaang/12137-adele-blanc-sec-4/
 sources:
 - grandocean
+- libris
 grandocean_id: 12137
 hidden: false
 added_at: '2026-08-24T14:45:17+00:00'

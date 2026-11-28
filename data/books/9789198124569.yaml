@@ -2,9 +2,11 @@ id: '9789198124569'
 isbn: '9789198124569'
 title: 'Home Made Comics #20'
 authors:
+- Forssblad, Ola
 - Forssblad, Ola m.fl.
 publisher: Home Made Comics
 year: 2026
+published: '2026'
 published_date: '2026-05-16'
 language: swe
 description: 'Home Made Comics #20 är för dig som vill läsa serier med taktlösa synthare, bastubadande
@@ -15,7 +17,9 @@ description: 'Home Made Comics #20 är för dig som vill läsa serier med taktl�
   sjuka kunder, tveksam ikonografi, wildstylade brandfacklor, rara kaniner, barnsliga övergrepp, frågvisa
   Yoko-fans, heta slutgörningstips och sprängkåta präster.'
 cover_url: covers/hmc_20.webp
+source_url: http://libris.kb.se/bib/4rg5bpv12zf18p8w
 more_info_url: https://www.homemadecomics.org/
 buy_url: https://www.homemadecomics.org/butik/home-made-comics-20
-sources: []
+sources:
+- libris
 hidden: false
