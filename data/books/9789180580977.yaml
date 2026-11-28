@@ -2,15 +2,17 @@ id: '9789180580977'
 isbn: '9789180580977'
 title: 'Tintin på månen : månen tur och retur del 1 & 2 : samlingsutgåva'
 authors:
+- Hergé
 - Hergé, 1907-1983
 publisher: '[Trosa] : Cobolt förlag'
 year: 2024
 published: '[2024]'
 language: swe
 description: Specialutgåvan av Månen tur och retur del 1 och 2 samlar båda albumen i en volym.
-cover_url: covers/9789180580977.webp
+cover_url: covers/9789180580977.jpg
 source_url: http://libris.kb.se/bib/k387dpvlhcq4p31b
 sources:
+- grandocean
 - libris
 hidden: false
 added_at: '2026-08-24T14:44:26+00:00'
