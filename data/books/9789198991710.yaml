@@ -1,7 +1,20 @@
 id: '9789198991710'
 isbn: '9789198991710'
 title: 'Transformers - Efterlyst: Galvatron - död eller levande'
-authors: []
+authors:
+- Alan, Richard
+- Anderson, Jeff
+- Boström, Johan
+- Furman, Simon
+- Furman, Simon, 1951-
+- Hitch, Bryan
+- Macchio, Ralph
+- Perlin, Don
+- Reed, Dan
+- Senior, Geoff
+- Simpson, Will
+- Smith, Robin
+- Starkings, Richard
 publisher: Ades Media
 year: 2026
 published: '2026'
@@ -14,6 +27,7 @@ cover_url: covers/9789198991710.jpg
 source_url: https://www.grandocean.se/shop/21-paa-gaang/12255-transformers---efterlyst-galvatron---dod-eller-levande/
 sources:
 - grandocean
+- libris
 grandocean_id: 12255
 hidden: false
 added_at: '2026-08-28T11:11:42+00:00'
