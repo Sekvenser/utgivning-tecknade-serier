@@ -2,6 +2,7 @@ id: '9789181290509'
 isbn: '9789181290509'
 title: Knasen - 75 år av skratt
 authors:
+- Semb, Göran
 - Walker, Brian
 - Walker, Mort
 publisher: Egmont
@@ -15,6 +16,7 @@ cover_url: covers/9789181290509.jpg
 source_url: https://www.grandocean.se/shop/10-allaalders/12174-knasen---75-aar-av-skratt/
 sources:
 - grandocean
+- libris
 grandocean_id: 12174
 hidden: false
 added_at: '2026-08-25T15:00:24+00:00'

@@ -3,6 +3,7 @@ isbn: '9789181290226'
 title: Fantomens historiska äventyr - Den fjärde Fantomen
 authors:
 - Bishop, David
+- Eriksson, Andreas
 - Granberg, Ulf
 - Leppänen, Kari
 - Vallvé, Jaime
@@ -19,6 +20,7 @@ cover_url: covers/9789181290226.jpg
 source_url: https://www.grandocean.se/shop/21-paa-gaang/12121-fantomens-historiska-aventyr---den-fjarde-fantomen/
 sources:
 - grandocean
+- libris
 grandocean_id: 12121
 hidden: false
 added_at: '2026-08-24T14:45:17+00:00'
